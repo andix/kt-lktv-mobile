@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.LKTV" parent="Theme.AppCompat.Leanback">
+        <item name="android:windowBackground">@color/main_background</item>
+        <item name="android:colorPrimary">@color/accent</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:textColorPrimary">@color/input_text</item>
+    </style>
+
+    <style name="Theme.LKTV.Splash" parent="Theme.LKTV">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

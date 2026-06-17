@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LKTV</string>
+    <string name="splash_tagline">Live Streaming TV</string>
+    <string name="enter_url_label">Enter Stream URL:</string>
+    <string name="btn_go">▶  GO</string>
+    <string name="exit_title">Exit LKTV</string>
+    <string name="exit_message">Are you sure you want to exit?</string>
+    <string name="exit_yes">Yes, Exit</string>
+    <string name="exit_no">No, Stay</string>
+</resources>
